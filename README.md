@@ -7,6 +7,7 @@ A targeted job discovery system that crawls official company career pages instea
 The Career Crawler is designed to eliminate "junk jobs" and "duplicate listings" by bypassing job boards (Indeed, LinkedIn, etc.) and going directly to the source: official company career sections.
 
 ### Key Features
+
 - **Official Site Only**: Hard block list for common job aggregators to ensure high data quality.
 - **Smart Discovery**: Automatically finds career pages (`/careers`, `/jobs`, etc.) using keyword scoring.
 - **AI-Powered Matching**: Scores jobs based on Title (+3), Skills (+2), and Location (+1). Threshold: Score >= 4.
@@ -28,12 +29,14 @@ graph TD
 ## 🛠️ Tech Stack
 
 ### Backend
+
 - **FastAPI**: Modern, high-performance web framework.
 - **BeautifulSoup4**: HTML parsing and job extraction.
 - **SQLAlchemy/SQLite**: Data persistence for crawls and results.
 - **Pydantic**: Data validation and API contracts.
 
 ### Frontend
+
 - **React + Vite**: Fast, modern frontend development.
 - **Tailwind CSS**: Utility-first styling (Custom premium dark theme).
 - **Lucide React**: Beautiful, consistent iconography.
@@ -43,11 +46,13 @@ graph TD
 ## 🏁 Getting Started
 
 ### Prerequisites
+
 - Python 3.8+
 - Node.js 16+
 - npm or yarn
 
 ### 1. Backend Setup
+
 ```bash
 cd backend
 python -m venv venv
@@ -59,14 +64,17 @@ source venv/bin/activate
 pip install -r requirements.txt
 python -m uvicorn app.main:app --reload
 ```
+
 The backend will run on `http://localhost:8000`.
 
 ### 2. Frontend Setup
+
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
+
 The frontend will run on `http://localhost:5173`.
 
 ## 📁 Project Structure
@@ -92,7 +100,9 @@ The frontend will run on `http://localhost:5173`.
 ```
 
 ## 🚫 Blocked Domains
-The system explicitly skips:
+
+The system explicitly skips the domains to redirect you towards them the scope is to achieve the Official Job postings in the Company webpage.The skipped Domains are as follows:
+
 - indeed.com
 - naukri.com
 - linkedin.com
@@ -102,4 +112,5 @@ The system explicitly skips:
 - (and other common aggregators)
 
 ## 📄 License
+
 MIT
